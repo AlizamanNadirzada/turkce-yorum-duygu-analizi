@@ -42,6 +42,7 @@ python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python -m unittest testler
 .venv/bin/jupyter nbconvert --to notebook --execute --inplace duygu_analizi.ipynb
+.venv/bin/python ek_analiz.py
 ```
 
 Tam çalıştırma Apple M3 üzerinde yaklaşık 2–3 dakika sürer. Rastgelelik tohumu 42'dir; yinelenen çalıştırmalar aynı tabloları verir.
@@ -54,6 +55,7 @@ Tam çalıştırma Apple M3 üzerinde yaklaşık 2–3 dakika sürer. Rastgeleli
 | `kod/onisleme.py` | Bölütleme, olumsuzluk işaretleme, yazım normalizasyonu |
 | `kod/veri.py` | Yükleme, temizleme, yakın tekrar grupları, eğitim/doğrulama/test bölmesi |
 | `kod/deney.py` | Koşullar, model, çapraz doğrulama, istatistik, yapay gürültü, tekrar etkisi |
+| `ek_analiz.py` | Makaledeki ek betimsel tablolar (olumsuz kökler, sözlük dışı oranı, uzunluk, kat yönleri) |
 | `testler.py` | 14 birim testi |
 | `sonuclar/` | Notebook'un ürettiği tablolar (CSV) ve şekiller (PNG) |
 
